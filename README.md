@@ -26,11 +26,11 @@ Spring Boot, REST APIs, and database integration.
 
 
 
-- ✅ User Registration & Login (Employer / Candidate)
-- ✅ Post, Update, Delete Job Listings
-- ✅ Search Jobs by Title / Location / Skills
-- ✅ Apply for Jobs
-- ✅ REST API with JSON responses
-- ✅ Spring Security (Basic Auth)
-- ✅ MySQL Database Integration
+-  User Registration & Login (Employer / Candidate)
+-  Post, Update, Delete Job Listings
+-  Search Jobs by Title / Location / Skills
+-  Apply for Jobs
+-  REST API with JSON responses
+-  Spring Security (Basic Auth)
+-  MySQL Database Integration
 
